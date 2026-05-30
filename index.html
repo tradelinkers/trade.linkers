@@ -1,0 +1,1986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trade Linkers - Premium International Import & Export Services. Connect with global markets through our comprehensive logistics and supply chain solutions.">
+    <meta name="keywords" content="import, export, international trade, logistics, supply chain, global sourcing">
+    <title>Trade Linkers - Connecting Global Markets | Premium Import & Export Services</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #D4AF37;
+            --dark-gold: #B8941E;
+            --light-gold: #F4E4B8;
+            --black: #000000;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #2a2a2a;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Animated Background */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            overflow: hidden;
+        }
+
+        .animated-bg::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(-5%, -5%) rotate(90deg); }
+            50% { transform: translate(-10%, 5%) rotate(180deg); }
+            75% { transform: translate(-5%, -5%) rotate(270deg); }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 5%;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            padding: 1rem 5%;
+            background: rgba(0, 0, 0, 0.8);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--light-gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+            cursor: pointer;
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.3)); }
+            50% { filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.6)); }
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            position: relative;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--light-gold));
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .menu-toggle span {
+            width: 30px;
+            height: 3px;
+            background: var(--gold);
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 0 5%;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(26,26,26,0.6) 100%),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:rgb(212,175,55);stop-opacity:0.1" /><stop offset="100%" style="stop-color:rgb(212,175,55);stop-opacity:0" /></linearGradient></defs><path d="M0,300 Q300,100 600,250 T1200,200 L1200,600 L0,600 Z" fill="url(%23grad1)"/><circle cx="150" cy="150" r="100" fill="rgba(212,175,55,0.05)"/><circle cx="900" cy="400" r="150" fill="rgba(212,175,55,0.03)"/><path d="M100,100 L300,150 L500,80 L700,180 L900,120 L1100,200" stroke="rgba(212,175,55,0.2)" stroke-width="2" fill="none"/></svg>');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+
+        .particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            background: var(--gold);
+            border-radius: 50%;
+            animation: rise 15s infinite ease-in-out;
+            opacity: 0.3;
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(100vh) scale(0);
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-100vh) scale(1);
+                opacity: 0;
+            }
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            text-align: center;
+            z-index: 2;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            color: var(--gold);
+            letter-spacing: 4px;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--white) 0%, var(--gold) 50%, var(--white) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            background-size: 200% auto;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        .hero-description {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1.2rem 3rem;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 50px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%);
+            color: var(--black);
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(212, 175, 55, 0.6);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--gold);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Glass Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .glass-card:hover::before {
+            left: 100%;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(212, 175, 55, 0.5);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 8rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .section-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--white) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        .about-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Founder Section */
+        .founder-section {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(0, 0, 0, 0.5) 100%);
+            border-radius: 30px;
+            padding: 4rem;
+            margin-top: 4rem;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .founder-content {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .founder-image {
+            position: relative;
+        }
+
+        .founder-img-container {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 3px solid var(--gold);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+            background: linear-gradient(135deg, var(--medium-gray) 0%, var(--dark-gray) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .founder-placeholder {
+            font-size: 8rem;
+            color: var(--gold);
+            opacity: 0.3;
+        }
+
+        .founder-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .founder-info h4 {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 2rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        .founder-info p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .founder-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--light-gold);
+            border-left: 3px solid var(--gold);
+            padding-left: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            position: relative;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .service-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .product-icon {
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .product-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .product-card ul {
+            list-style: none;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .product-card ul li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .product-card ul li::before {
+            content: '→';
+            color: var(--gold);
+            margin-right: 10px;
+        }
+
+        /* Order Form Section */
+        .order-form-section {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(0, 0, 0, 0.5) 100%);
+            border-radius: 30px;
+            padding: 4rem;
+            margin-top: 4rem;
+        }
+
+        .form-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-size: 1rem;
+            color: var(--gold);
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 1.2rem;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-group-full {
+            grid-column: 1 / -1;
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            position: relative;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .testimonial-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .testimonial-position {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            text-align: center;
+            padding: 2.5rem;
+        }
+
+        .contact-icon {
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .contact-card p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .contact-card a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card a:hover {
+            color: var(--light-gold);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 4rem 5% 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+            padding-left: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.95) 0%, rgba(184, 148, 30, 0.95) 100%);
+            color: var(--black);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 80px rgba(212, 175, 55, 0.5);
+            z-index: 10000;
+            text-align: center;
+            max-width: 500px;
+            backdrop-filter: blur(20px);
+        }
+
+        .success-message.show {
+            display: block;
+            animation: popIn 0.5s ease-out;
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: translate(-50%, -50%) scale(0);
+                opacity: 0;
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 1;
+            }
+        }
+
+        .success-message i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .success-message h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .success-message p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%);
+            color: var(--black);
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.6);
+        }
+
+        .scroll-top.show {
+            display: flex;
+        }
+
+        /* Loading Animation */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-circle {
+            width: 80px;
+            height: 80px;
+            border: 4px solid rgba(212, 175, 55, 0.2);
+            border-top-color: var(--gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background: rgba(0, 0, 0, 0.98);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                justify-content: center;
+                transition: right 0.4s ease;
+                border-left: 1px solid rgba(212, 175, 55, 0.3);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .menu-toggle {
+                display: flex;
+                z-index: 1001;
+            }
+
+            .menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(8px, 8px);
+            }
+
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(8px, -8px);
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .hero-description {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .about-content,
+            .founder-content {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            section {
+                padding: 5rem 5%;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .stat-number {
+                font-size: 3rem;
+            }
+
+            .services-grid,
+            .products-grid,
+            .testimonials-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .glass-card,
+            .service-card,
+            .testimonial-card {
+                padding: 2rem;
+            }
+
+            .order-form-section,
+            .founder-section {
+                padding: 2rem;
+            }
+        }
+
+        /* World Map Animation */
+        .world-map {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0.1;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500"><path d="M150,150 Q200,100 250,150 T350,150 M400,200 L450,180 L500,220 M600,180 Q650,150 700,180 M300,300 L350,280 L400,310 L450,290 M550,250 Q600,230 650,250 T750,250" stroke="rgba(212,175,55,0.3)" stroke-width="2" fill="none"/><circle cx="250" cy="150" r="5" fill="rgba(212,175,55,0.5)"/><circle cx="500" cy="220" r="5" fill="rgba(212,175,55,0.5)"/><circle cx="700" cy="180" r="5" fill="rgba(212,175,55,0.5)"/><circle cx="400" cy="310" r="5" fill="rgba(212,175,55,0.5)"/></svg>');
+            background-size: cover;
+            background-position: center;
+            animation: mapFloat 30s ease-in-out infinite;
+        }
+
+        @keyframes mapFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">TRADE LINKERS</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#order">Order Now</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="world-map"></div>
+        </div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Premium International Trade Solutions</p>
+            <h1 class="hero-title">Trade Linkers<br>Connecting Global Markets</h1>
+            <p class="hero-description">
+                Your trusted partner in international import and export. We bridge continents, 
+                connect businesses, and deliver excellence across global supply chains.
+            </p>
+            <div class="cta-buttons">
+                <a href="#order" class="btn btn-primary">Request a Quote</a>
+                <a href="#services" class="btn btn-secondary">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section>
+        <div class="stats">
+            <div class="stat-item glass-card">
+                <div class="stat-number" data-target="150">0</div>
+                <div class="stat-label">Countries Served</div>
+            </div>
+            <div class="stat-item glass-card">
+                <div class="stat-number" data-target="5000">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-item glass-card">
+                <div class="stat-number" data-target="10000">0</div>
+                <div class="stat-label">Successful Shipments</div>
+            </div>
+            <div class="stat-item glass-card">
+                <div class="stat-number" data-target="15">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header">
+            <p class="section-subtitle">Who We Are</p>
+            <h2 class="section-title">About Trade Linkers</h2>
+            <p class="section-description">
+                A premier international import and export company dedicated to facilitating 
+                seamless global trade operations with integrity, efficiency, and excellence.
+            </p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Global Trade Excellence</h3>
+                <p>
+                    Trade Linkers is a cutting-edge international import and export company that 
+                    specializes in connecting businesses with global markets. We provide comprehensive 
+                    trade solutions that encompass product sourcing, quality control, logistics 
+                    management, and customs clearance.
+                </p>
+                <p>
+                    With a vast network spanning over 150 countries, we have established ourselves 
+                    as a reliable partner for businesses seeking to expand their international reach. 
+                    Our expertise covers a wide range of industries and product categories, ensuring 
+                    that we can meet diverse client requirements with precision and professionalism.
+                </p>
+                <p>
+                    Our commitment to excellence, combined with state-of-the-art technology and a 
+                    customer-first approach, makes us the preferred choice for businesses worldwide 
+                    looking to navigate the complexities of international trade.
+                </p>
+            </div>
+            <div class="about-image glass-card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" style="width: 100%; height: 100%;">
+                    <defs>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0.3" />
+                            <stop offset="100%" style="stop-color:#D4AF37;stop-opacity:0.1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Cargo Ship -->
+                    <rect x="150" y="250" width="300" height="80" fill="url(#grad2)" rx="5"/>
+                    <rect x="180" y="220" width="240" height="30" fill="rgba(212,175,55,0.4)"/>
+                    <rect x="200" y="180" width="80" height="40" fill="rgba(212,175,55,0.3)"/>
+                    <rect x="290" y="180" width="80" height="40" fill="rgba(212,175,55,0.3)"/>
+                    <rect x="380" y="180" width="20" height="40" fill="rgba(212,175,55,0.5)"/>
+                    <!-- Waves -->
+                    <path d="M0,330 Q50,320 100,330 T200,330 T300,330 T400,330 T500,330 T600,330" stroke="rgba(212,175,55,0.2)" stroke-width="2" fill="none"/>
+                    <path d="M0,350 Q50,340 100,350 T200,350 T300,350 T400,350 T500,350 T600,350" stroke="rgba(212,175,55,0.15)" stroke-width="2" fill="none"/>
+                    <!-- Containers -->
+                    <rect x="210" y="190" width="30" height="25" fill="#D4AF37" opacity="0.6"/>
+                    <rect x="245" y="190" width="30" height="25" fill="#D4AF37" opacity="0.5"/>
+                    <rect x="300" y="190" width="30" height="25" fill="#D4AF37" opacity="0.6"/>
+                    <rect x="335" y="190" width="30" height="25" fill="#D4AF37" opacity="0.5"/>
+                    <!-- Globe Lines -->
+                    <circle cx="450" cy="100" r="60" stroke="rgba(212,175,55,0.3)" stroke-width="2" fill="none"/>
+                    <ellipse cx="450" cy="100" rx="60" ry="30" stroke="rgba(212,175,55,0.2)" stroke-width="1.5" fill="none"/>
+                    <ellipse cx="450" cy="100" rx="30" ry="60" stroke="rgba(212,175,55,0.2)" stroke-width="1.5" fill="none"/>
+                    <line x1="390" y1="100" x2="510" y2="100" stroke="rgba(212,175,55,0.2)" stroke-width="1.5"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section>
+        <div class="founder-section">
+            <div class="founder-content">
+                <div class="founder-image">
+                    <div class="founder-img-container">
+                        <i class="fas fa-user-tie founder-placeholder"></i>
+                    </div>
+                </div>
+                <div class="founder-info">
+                    <h3>Rasheed Ahmad</h3>
+                    <h4>Founder & CEO</h4>
+                    <p>
+                        With over 15 years of experience in international trade and logistics, 
+                        Rasheed Ahmad founded Trade Linkers with a vision to revolutionize the 
+                        import-export industry. His expertise in global supply chain management 
+                        and deep understanding of international markets has positioned Trade Linkers 
+                        as a leader in the field.
+                    </p>
+                    <p>
+                        Under his leadership, the company has grown from a small trading firm to 
+                        a multinational corporation serving clients across six continents. Rasheed's 
+                        commitment to innovation, customer satisfaction, and ethical business practices 
+                        continues to drive the company's success.
+                    </p>
+                    <div class="founder-quote">
+                        "Our mission is to make international trade accessible, efficient, and 
+                        profitable for businesses of all sizes. We don't just move products; 
+                        we build lasting partnerships that transcend borders."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-header">
+            <p class="section-subtitle">What We Offer</p>
+            <h2 class="section-title">Our Premium Services</h2>
+            <p class="section-description">
+                Comprehensive import and export solutions tailored to your business needs, 
+                backed by expertise and global reach.
+            </p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card glass-card">
+                <i class="fas fa-ship service-icon"></i>
+                <h3>Import & Export</h3>
+                <p>
+                    Complete import and export services handling all aspects of international 
+                    trade, from documentation to delivery, ensuring smooth cross-border transactions.
+                </p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-globe-americas service-icon"></i>
+                <h3>Global Sourcing</h3>
+                <p>
+                    Access to a worldwide network of verified suppliers and manufacturers. We source 
+                    quality products at competitive prices from any country around the globe.
+                </p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-truck-loading service-icon"></i>
+                <h3>Logistics Management</h3>
+                <p>
+                    End-to-end logistics solutions including warehousing, freight forwarding, 
+                    and last-mile delivery with real-time tracking and monitoring.
+                </p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-file-invoice service-icon"></i>
+                <h3>Customs Clearance</h3>
+                <p>
+                    Expert customs clearance services ensuring compliance with international 
+                    regulations, handling all documentation and import/export permits.
+                </p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-check-circle service-icon"></i>
+                <h3>Quality Control</h3>
+                <p>
+                    Rigorous quality inspection and verification processes to ensure products 
+                    meet international standards before shipment.
+                </p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-headset service-icon"></i>
+                <h3>24/7 Support</h3>
+                <p>
+                    Round-the-clock customer support in multiple languages, providing assistance 
+                    and updates throughout your shipment journey.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="section-header">
+            <p class="section-subtitle">Product Range</p>
+            <h2 class="section-title">Product Categories</h2>
+            <p class="section-description">
+                We handle a diverse range of products across multiple industries, 
+                ensuring quality and reliability in every shipment.
+            </p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card glass-card">
+                <i class="fas fa-industry product-icon"></i>
+                <h4>Industrial Equipment</h4>
+                <ul>
+                    <li>Machinery & Tools</li>
+                    <li>Manufacturing Equipment</li>
+                    <li>Construction Materials</li>
+                    <li>Industrial Supplies</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-microchip product-icon"></i>
+                <h4>Electronics</h4>
+                <ul>
+                    <li>Consumer Electronics</li>
+                    <li>Computer Hardware</li>
+                    <li>Telecommunications</li>
+                    <li>Electronic Components</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-tshirt product-icon"></i>
+                <h4>Textiles & Apparel</h4>
+                <ul>
+                    <li>Clothing & Fashion</li>
+                    <li>Fabrics & Textiles</li>
+                    <li>Home Textiles</li>
+                    <li>Leather Goods</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-apple-alt product-icon"></i>
+                <h4>Food & Agriculture</h4>
+                <ul>
+                    <li>Fresh Produce</li>
+                    <li>Processed Foods</li>
+                    <li>Agricultural Products</li>
+                    <li>Beverages</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-car product-icon"></i>
+                <h4>Automotive</h4>
+                <ul>
+                    <li>Auto Parts</li>
+                    <li>Vehicles</li>
+                    <li>Accessories</li>
+                    <li>Maintenance Supplies</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-couch product-icon"></i>
+                <h4>Furniture & Décor</h4>
+                <ul>
+                    <li>Home Furniture</li>
+                    <li>Office Furniture</li>
+                    <li>Interior Décor</li>
+                    <li>Lighting</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-heartbeat product-icon"></i>
+                <h4>Healthcare</h4>
+                <ul>
+                    <li>Medical Equipment</li>
+                    <li>Pharmaceuticals</li>
+                    <li>Healthcare Supplies</li>
+                    <li>Personal Care</li>
+                </ul>
+            </div>
+            <div class="product-card glass-card">
+                <i class="fas fa-gem product-icon"></i>
+                <h4>Luxury Goods</h4>
+                <ul>
+                    <li>Jewelry & Watches</li>
+                    <li>Designer Products</li>
+                    <li>Premium Accessories</li>
+                    <li>Collectibles</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order">
+        <div class="section-header">
+            <p class="section-subtitle">Get Started</p>
+            <h2 class="section-title">Request Your Order</h2>
+            <p class="section-description">
+                Place your order from anywhere in the world. Simply fill out the form below 
+                and our team will contact you within 24 hours with a customized quote.
+            </p>
+        </div>
+        <div class="order-form-section">
+            <form class="form-container" id="orderForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="companyName">Company Name *</label>
+                        <input type="text" id="companyName" name="companyName" required placeholder="Your company name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 8900">
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Country *</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select your country</option>
+                            <option value="United States">United States</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Germany">Germany</option>
+                            <option value="France">France</option>
+                            <option value="China">China</option>
+                            <option value="Japan">Japan</option>
+                            <option value="India">India</option>
+                            <option value="UAE">United Arab Emirates</option>
+                            <option value="Saudi Arabia">Saudi Arabia</option>
+                            <option value="Pakistan">Pakistan</option>
+                            <option value="Bangladesh">Bangladesh</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget (USD) *</label>
+                        <input type="text" id="budget" name="budget" required placeholder="e.g., $10,000">
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="product">Product Required *</label>
+                        <input type="text" id="product" name="product" required placeholder="Describe the product you need">
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity *</label>
+                        <input type="text" id="quantity" name="quantity" required placeholder="e.g., 1000 units">
+                    </div>
+                </div>
+                <div class="form-group form-group-full">
+                    <label for="deliveryAddress">Delivery Address *</label>
+                    <textarea id="deliveryAddress" name="deliveryAddress" required placeholder="Enter complete delivery address"></textarea>
+                </div>
+                <div class="form-group form-group-full">
+                    <label for="additionalNotes">Additional Notes / Specifications</label>
+                    <textarea id="additionalNotes" name="additionalNotes" placeholder="Any special requirements, quality standards, or additional information..."></textarea>
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Submit Order Request
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="section-header">
+            <p class="section-subtitle">Client Reviews</p>
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-description">
+                Trusted by thousands of businesses worldwide for reliable and efficient 
+                international trade solutions.
+            </p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "Trade Linkers has transformed our international sourcing operations. Their 
+                    professionalism, attention to detail, and global network are unmatched. 
+                    Highly recommended!"
+                </p>
+                <p class="testimonial-author">Michael Chen</p>
+                <p class="testimonial-position">CEO, Global Tech Solutions</p>
+            </div>
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "Working with Rasheed and his team has been an absolute pleasure. They handle 
+                    everything from sourcing to delivery with exceptional efficiency. Our go-to 
+                    partner for all imports."
+                </p>
+                <p class="testimonial-author">Sarah Williams</p>
+                <p class="testimonial-position">Director, Premium Retail Group</p>
+            </div>
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "Outstanding service! Trade Linkers helped us expand into three new markets. 
+                    Their expertise in logistics and customs clearance saved us time and money."
+                </p>
+                <p class="testimonial-author">Ahmed Al-Rashid</p>
+                <p class="testimonial-position">Managing Partner, Gulf Industries</p>
+            </div>
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "The quality control and attention to detail are impressive. Every shipment 
+                    arrives exactly as ordered. Trade Linkers sets the standard for international 
+                    trade excellence."
+                </p>
+                <p class="testimonial-author">Jennifer Martinez</p>
+                <p class="testimonial-position">Procurement Head, Fashion House Ltd</p>
+            </div>
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "Reliable, professional, and incredibly efficient. Trade Linkers has been 
+                    instrumental in our company's global expansion. Their 24/7 support is invaluable."
+                </p>
+                <p class="testimonial-author">David Thompson</p>
+                <p class="testimonial-position">VP Operations, Manufacturing Corp</p>
+            </div>
+            <div class="testimonial-card glass-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-quote">
+                    "From the first consultation to final delivery, the experience was seamless. 
+                    Trade Linkers delivers on their promises every single time. A true partner 
+                    in success."
+                </p>
+                <p class="testimonial-author">Priya Sharma</p>
+                <p class="testimonial-position">Founder, Elite Imports</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header">
+            <p class="section-subtitle">Get in Touch</p>
+            <h2 class="section-title">Contact Information</h2>
+            <p class="section-description">
+                Reach out to us through any of the following channels. Our team is available 
+                24/7 to assist you with your international trade needs.
+            </p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card glass-card">
+                <i class="fas fa-envelope contact-icon"></i>
+                <h3>Email Us</h3>
+                <p>
+                    <a href="mailto:info@tradelinkers.com">info@tradelinkers.com</a><br>
+                    <a href="mailto:orders@tradelinkers.com">orders@tradelinkers.com</a>
+                </p>
+            </div>
+            <div class="contact-card glass-card">
+                <i class="fas fa-phone contact-icon"></i>
+                <h3>Call Us</h3>
+                <p>
+                    <a href="tel:+1234567890">+1 (234) 567-8900</a><br>
+                    <a href="tel:+9876543210">+98 (765) 432-1000</a>
+                </p>
+            </div>
+            <div class="contact-card glass-card">
+                <i class="fas fa-map-marker-alt contact-icon"></i>
+                <h3>Visit Us</h3>
+                <p>
+                    Trade Linkers Headquarters<br>
+                    International Business District<br>
+                    Global Trade Center, Floor 25
+                </p>
+            </div>
+            <div class="contact-card glass-card">
+                <i class="fab fa-whatsapp contact-icon"></i>
+                <h3>WhatsApp</h3>
+                <p>
+                    <a href="https://wa.me/1234567890" target="_blank">+1 (234) 567-8900</a><br>
+                    Available 24/7 for quick queries
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Trade Linkers</h3>
+                <p>
+                    Your trusted partner in international import and export, connecting 
+                    businesses with global opportunities since 2008.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#products">Products</a>
+                <a href="#order">Place Order</a>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#services">Import & Export</a>
+                <a href="#services">Global Sourcing</a>
+                <a href="#services">Logistics</a>
+                <a href="#services">Customs Clearance</a>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <a href="#contact">Contact Us</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Trade Linkers. Founded by Rasheed Ahmad. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <i class="fas fa-check-circle"></i>
+        <h3>Order Submitted Successfully!</h3>
+        <p>Thank you for your order request. Our team will contact you within 24 hours with a detailed quote.</p>
+        <button class="btn btn-primary" onclick="closeSuccessMessage()">Close</button>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Loader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.querySelector('.loader').classList.add('hidden');
+            }, 1000);
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Animated particles
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 30; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            particle.style.width = Math.random() * 5 + 2 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 15 + 's';
+            particle.style.animationDuration = Math.random() * 10 + 10 + 's';
+            particlesContainer.appendChild(particle);
+        }
+
+        // Counter animation for stats
+        const animateCounter = (element) => {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const increment = target / (duration / 16);
+            let current = 0;
+
+            const updateCounter = () => {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current) + '+';
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target + '+';
+                }
+            };
+
+            updateCounter();
+        };
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('stat-number')) {
+                        animateCounter(entry.target);
+                    }
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements
+        document.querySelectorAll('.stat-number, .glass-card, .service-card, .product-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Form submission
+        const orderForm = document.getElementById('orderForm');
+        const successMessage = document.getElementById('successMessage');
+
+        orderForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(orderForm);
+            const orderData = {};
+            formData.forEach((value, key) => {
+                orderData[key] = value;
+            });
+
+            // Log order data (in production, send to server)
+            console.log('Order Data:', orderData);
+
+            // Show success message
+            successMessage.classList.add('show');
+
+            // Reset form
+            orderForm.reset();
+
+            // Auto-close success message after 5 seconds
+            setTimeout(() => {
+                closeSuccessMessage();
+            }, 5000);
+        });
+
+        function closeSuccessMessage() {
+            successMessage.classList.remove('show');
+        }
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add parallax effect to hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero-content');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+                hero.style.opacity = 1 - scrolled / 700;
+            }
+        });
+
+        // Add hover effect to glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-10px)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+            });
+        });
+
+        // Add typing effect to hero title (optional enhancement)
+        const heroTitle = document.querySelector('.hero-title');
+        const titleText = heroTitle.textContent;
+        heroTitle.textContent = '';
+        let charIndex = 0;
+
+        function typeTitle() {
+            if (charIndex < titleText.length) {
+                heroTitle.textContent += titleText.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeTitle, 100);
+            }
+        }
+
+        // Start typing effect after loader
+        setTimeout(() => {
+            typeTitle();
+        }, 1500);
+
+        // Add scroll reveal animation
+        const revealElements = document.querySelectorAll('.section-header, .about-content, .founder-section');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(50px)';
+            el.style.transition = 'all 0.8s ease-out';
+            revealObserver.observe(el);
+        });
+
+        // Form validation enhancement
+        const formInputs = document.querySelectorAll('.form-group input, .form-group select, .form-group textarea');
+        
+        formInputs.forEach(input => {
+            input.addEventListener('blur', () => {
+                if (input.value.trim() !== '') {
+                    input.style.borderColor = 'var(--gold)';
+                } else if (input.hasAttribute('required')) {
+                    input.style.borderColor = '#ff6b6b';
+                }
+            });
+            
+            input.addEventListener('focus', () => {
+                input.style.borderColor = 'var(--gold)';
+            });
+        });
+
+        // Add dynamic year to footer
+        const currentYear = new Date().getFullYear();
+        document.querySelector('.footer-bottom p').innerHTML = 
+            `&copy; ${currentYear} Trade Linkers. Founded by Rasheed Ahmad. All Rights Reserved.`;
+
+        // Prevent form resubmission on page refresh
+        if (window.history.replaceState) {
+            window.history.replaceState(null, null, window.location.href);
+        }
+
+        // Add loading state to submit button
+        orderForm.addEventListener('submit', function() {
+            const submitBtn = this.querySelector('button[type="submit"]');
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Order Request';
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+
+        // Add real-time form validation
+        const emailInput = document.getElementById('email');
+        emailInput.addEventListener('input', function() {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(this.value) && this.value !== '') {
+                this.style.borderColor = '#ff6b6b';
+            } else {
+                this.style.borderColor = 'var(--gold)';
+            }
+        });
+
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', function() {
+            this.value = this.value.replace(/[^\d+\s()-]/g, '');
+        });
+
+        // Add currency formatting to budget field
+        const budgetInput = document.getElementById('budget');
+        budgetInput.addEventListener('blur', function() {
+            let value = this.value.replace(/[^\d]/g, '');
+            if (value) {
+                this.value = '$' + parseInt(value).toLocaleString();
+            }
+        });
+
+        budgetInput.addEventListener('focus', function() {
+            this.value = this.value.replace(/[^\d]/g, '');
+        });
+
+        console.log('%c Trade Linkers - Premium Import & Export Services ', 'background: #D4AF37; color: #000; font-size: 20px; font-weight: bold; padding: 10px;');
+        console.log('%c Founder: Rasheed Ahmad ', 'background: #000; color: #D4AF37; font-size: 14px; padding: 5px;');
+    </script>
+</body>
+</html>
